@@ -72,9 +72,10 @@ flowchart LR
 ├── 📁 workflows/
 │   └── Monitor LAN.json
 ├── 📁 docs/
-│   └── (documentation)
+│   └── Monitor_LAN_Context_AI.md
 └── 📁 screenshots/
-    └── (workflow screenshots)
+    ├── telegram-output.png
+    └── workflow-overview.png
 ```
 
 ---
