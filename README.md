@@ -6,6 +6,9 @@
 
 > **Automated Network Monitoring System** that pings infrastructure servers and sends daily status reports via Telegram.
 
+> [!IMPORTANT]
+> **Development Transparency**: This project utilizes **AI-assisted** code generation for specific **Bash scripts** and **JavaScript** logic. All AI-generated code has been manually reviewed and verified by a human engineer to ensure security, reliability, and code quality.
+
 ---
 
 ## 📌 Overview
